@@ -1,5 +1,5 @@
 # mnistasm
-mnistasm is an x64 assembly implementation of an [mnist](https://en.wikipedia.org/wiki/MNIST_database) digit classifier. it predicts a given digit's label by picking the label of the nearest neighbor in by cosine similarity.
+mnistasm is an x64 assembly implementation of an [mnist](https://en.wikipedia.org/wiki/MNIST_database) digit classifier. it predicts a given digit's label by picking the label of the nearest neighbor by cosine similarity.
 
 the original mnist dataset contains 28x28 grayscale images, but they're really 20x20 images centered by mass and padded by 4 on each side. the preprocess step extracts this 20x20 center, flattens it, and rounds pixel values to 0 or 1.
 
